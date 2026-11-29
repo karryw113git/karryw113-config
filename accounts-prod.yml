@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to EazyBank accounts related prod APIs "
+  message: "Welcome to EazyBank accounts related production APIs "
   contactDetails:
     name: "Reine Aishwarya - Product Owner"
     email: "{cipher}b07fd4c5a925e60ec0cd0ad56c5932022ed7b7ae4c59061bce288c420ec0b1dfbd03b4642511c58bae7aca3919a6b6fb"
