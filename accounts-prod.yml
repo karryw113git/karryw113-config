@@ -5,7 +5,7 @@ accounts:
   message: "Welcome to EazyBank accounts related prod APIs "
   contactDetails:
     name: "Reine Aishwarya - Product Owner"
-    email: "aishwarya@eazybank.com"
+    email: "{cipher}b07fd4c5a925e60ec0cd0ad56c5932022ed7b7ae4c59061bce288c420ec0b1dfbd03b4642511c58bae7aca3919a6b6fb"
   onCallSupport:
     - (453) 392-4829
     - (236) 203-0384
