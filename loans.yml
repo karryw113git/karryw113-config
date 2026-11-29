@@ -1,0 +1,10 @@
+build:
+  version: "3.0"
+cards:
+  message: "Welcome to EazyBank cards related local APIs "
+  contactDetails:
+    name: "Minani aplause - Developer"
+    email: "miani@eazybank.com"
+  onCallSupport:
+    - (412) 419-3001
+    - (915) 382-1222
